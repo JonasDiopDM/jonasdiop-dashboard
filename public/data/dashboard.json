@@ -1,0 +1,168 @@
+{
+  "dateLabel": "Mise à jour quotidienne à 6 h 30",
+  "sourceStatus": "Mode aperçu · connexion automatique à configurer",
+  "summary": {
+    "focusLabel": "Cap du jour",
+    "headline": "Créer de l’élan sur ce qui compte vraiment.",
+    "intro": "Votre espace de pilotage rassemble calendrier, emails, tâches, projets et documents dans une vue claire et immédiatement exploitable.",
+    "priorities": [
+      "Traiter la décision la plus importante avant midi",
+      "Répondre aux messages qui bloquent une prochaine étape",
+      "Protéger un bloc de concentration sans interruption"
+    ]
+  },
+  "events": [
+    {
+      "start": "09:00",
+      "end": "09:30",
+      "title": "Point quotidien",
+      "details": "Revue rapide des priorités et des blocages",
+      "conflict": false
+    },
+    {
+      "start": "11:00",
+      "end": "12:00",
+      "title": "Réunion projet",
+      "details": "Préparer les décisions et les prochaines actions",
+      "conflict": false
+    },
+    {
+      "start": "15:30",
+      "end": "16:00",
+      "title": "Suivi partenaires",
+      "details": "Valider les éléments en attente",
+      "conflict": false
+    }
+  ],
+  "emails": [
+    {
+      "sender": "Équipe projet",
+      "subject": "Validation nécessaire pour avancer",
+      "summary": "Une décision courte est requise pour débloquer la prochaine étape.",
+      "action": "Répondre aujourd’hui",
+      "label": "Réponse requise"
+    },
+    {
+      "sender": "Administration",
+      "subject": "Échéance de document",
+      "summary": "Un document doit être vérifié avant la date limite.",
+      "action": "Vérifier et confirmer",
+      "label": "Échéance"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "title": "Finaliser la priorité principale",
+      "project": "Direction",
+      "deadline": "Aujourd’hui",
+      "priority": "Urgent",
+      "done": false
+    },
+    {
+      "id": "task-2",
+      "title": "Préparer la réunion projet",
+      "project": "Opérations",
+      "deadline": "Avant 11:00",
+      "priority": "À faire",
+      "done": false
+    },
+    {
+      "id": "task-3",
+      "title": "Répondre aux emails bloquants",
+      "project": "Communication",
+      "deadline": "Aujourd’hui",
+      "priority": "À faire",
+      "done": false
+    },
+    {
+      "id": "task-4",
+      "title": "Mettre à jour le suivi hebdomadaire",
+      "project": "Pilotage",
+      "deadline": "Cette semaine",
+      "priority": "Planifié",
+      "done": false
+    }
+  ],
+  "projects": [
+    {
+      "name": "The Game Changer Dashboard",
+      "progress": 82,
+      "nextAction": "Connecter la mise à jour GitHub quotidienne"
+    },
+    {
+      "name": "Développement commercial",
+      "progress": 61,
+      "nextAction": "Prioriser les trois prochaines opportunités"
+    },
+    {
+      "name": "Système opérationnel",
+      "progress": 45,
+      "nextAction": "Documenter le prochain processus critique"
+    }
+  ],
+  "deadlines": [
+    {
+      "date": "J+2",
+      "title": "Validation du livrable",
+      "preparation": "Relire le contenu et centraliser les commentaires.",
+      "status": "À préparer",
+      "urgent": true
+    },
+    {
+      "date": "J+5",
+      "title": "Revue hebdomadaire",
+      "preparation": "Mettre à jour les avancées, décisions et blocages.",
+      "status": "À venir",
+      "urgent": false
+    }
+  ],
+  "files": [
+    {
+      "name": "Plan de travail — semaine en cours",
+      "type": "Google Drive",
+      "reason": "Utile pour la revue des priorités",
+      "url": ""
+    },
+    {
+      "name": "Notes de réunion projet",
+      "type": "Google Drive",
+      "reason": "Contexte nécessaire avant la réunion de 11 h",
+      "url": ""
+    },
+    {
+      "name": "Suivi des actions",
+      "type": "Google Drive",
+      "reason": "Centralise les engagements et les échéances",
+      "url": ""
+    }
+  ],
+  "plan": [
+    {
+      "time": "08:30",
+      "title": "Lecture du dashboard et choix des trois priorités",
+      "type": "Préparation"
+    },
+    {
+      "time": "09:30",
+      "title": "Bloc de concentration sur la priorité principale",
+      "type": "Travail ciblé"
+    },
+    {
+      "time": "10:45",
+      "title": "Pause et préparation de réunion",
+      "type": "Pause"
+    },
+    {
+      "time": "13:30",
+      "title": "Réponses aux emails importants",
+      "type": "Communication"
+    },
+    {
+      "time": "16:30",
+      "title": "Clôture des actions et préparation de demain",
+      "type": "Pilotage"
+    }
+  ]
+}
+

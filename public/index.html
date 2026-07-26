@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#120b0d">
+    <meta name="description" content="Tableau de bord quotidien de Jonas Diop">
+    <title>The Game Changer Dashboard</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <span class="brand-mark">JD</span>
+          <div><strong>The Game Changer</strong><small>Daily Dashboard</small></div>
+        </div>
+        <nav id="navigation" aria-label="Navigation principale"></nav>
+        <div class="connection-card">
+          <span class="status-dot"></span>
+          <div><strong>Données quotidiennes</strong><small id="source-status">Chargement…</small></div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <button class="icon-button menu-button" id="menu-button" aria-label="Ouvrir le menu">☰</button>
+          <div>
+            <p class="eyebrow" id="today-label">TABLEAU DE BORD</p>
+            <h1 id="page-title">Vue d’ensemble</h1>
+          </div>
+          <div class="topbar-actions">
+            <label class="search">
+              <span>⌕</span>
+              <input id="search" type="search" placeholder="Rechercher" autocomplete="off">
+            </label>
+            <button class="profile" aria-label="Profil de Jonas Diop">JD</button>
+          </div>
+        </header>
+
+        <section class="content" id="content" aria-live="polite">
+          <div class="loading-card">Chargement de votre dashboard…</div>
+        </section>
+      </main>
+    </div>
+    <div class="scrim" id="scrim"></div>
+  </body>
+</html>
+
